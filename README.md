@@ -47,7 +47,7 @@ I'm a DevOps engineer specialising in cloud-native infrastructure on AWS, with a
 
 A production-grade Kubernetes platform on AWS EKS hosting a self-hosted Memos note-taking application. Infrastructure provisioned with modular Terraform, cluster tooling managed via Helmfile and application delivery handled through a GitOps workflow using ArgoCD.
 
-🔹 **GitOps delivery with ArgoCD** — cluster state always reflects Git
+🔹 **GitOps delivery with ArgoCD** - cluster state always reflects Git
 
 🔹 **Automated DNS and TLS** via ExternalDNS and CertManager
 
@@ -55,7 +55,7 @@ A production-grade Kubernetes platform on AWS EKS hosting a self-hosted Memos no
 
 🔹 **Full observability** with Prometheus and Grafana
 
-🔹 **5 GitHub Actions pipelines** with OIDC — zero static credentials
+🔹 **5 GitHub Actions pipelines** with OIDC - zero static credentials
 
 🔹 **RDS PostgreSQL** as the managed database backend in private subnets
 
@@ -84,6 +84,6 @@ A live endpoint monitoring platform running at [status.cloudbysamar.com](https:/
 
 🔹 **Automated deployment** with no manual infrastructure steps
 
-🔹 **OIDC federation** between GitHub Actions and AWS — no static credentials
+🔹 **OIDC federation** between GitHub Actions and AWS - no static credentials
 
 ---
